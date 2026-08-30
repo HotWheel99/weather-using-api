@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מזג אוויר</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="weather">
+        <section class="weather__card">
+
+            <header class="weather__header">
+                <div>
+                    <p class="weather__date">made by Sasha</p>
+                    <h1 class="weather__city">ירושלים</h1>
+                </div>
+
+                <div class="weather__clock-box">
+                    <p id="weather__clock">00:00:00</p>
+                </div>
+                <div class="weather__search-box">
+                    <input class="weather__location-checkbox" id="weather__checkbox" type="checkbox">
+                    <label class="weather__location-btn-text" for="weather__checkbox">שינוי מיקום 🔍</label>
+                    <input type="text" class="weather__search-input">
+                </div>
+            </header>
+
+            <div class="weather__current">
+                <div class="weather__temperature">
+                    <span class="weather__icon">☀️</span>
+
+                    <div>
+                        <p class="weather__degrees"  id="temp">0</p>
+                        <p class="weather__description">בהיר ונעים</p>
+                    </div>
+                </div>
+
+                <div class="weather__details">
+                    <article class="weather__detail">
+                        <span class="weather__detail-icon">💧</span>
+                        <div>
+                            <p class="weather__detail-title">לחות</p>
+                            <p class="weather__detail-value" id="humidity">42%</p>
+                        </div>
+                    </article>
+
+                    <article class="weather__detail">
+                        <span class="weather__detail-icon">💨</span>
+                        <div>
+                            <p class="weather__detail-title">רוח</p>
+                            <p class="weather__detail-value" id="windSpeed">14 קמ״ש</p>
+                        </div>
+                    </article>
+
+                    <article class="weather__detail">
+                        <div>
+                            <span class="weather__detail-icon">🌡️</span>
+                        </div>
+                        <div>
+                            <p class="weather__detail-title">מרגיש כמו</p>
+                            <p class="weather__detail-value" id="apparent">29°</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!--
+
+            API — способ, которым один сайт получает данные от другого сервиса.
+            
+            endpoint — адрес, куда отправляется запрос.
+            
+            request — запрос.
+            
+            response — ответ.
+            
+            query parameters — параметры внутри адреса запроса, например координаты, язык и нужные погодные данные.
+            
+            status code — результат запроса: 200, 404, 401, 500 и так далее.s
+
+            <section class="forecast">
+                <h2 class="forecast__title">תחזית לשבוע הקרוב</h2>
+
+                <div class="forecast__list">
+                    <article class="forecast__day">
+                        <p class="forecast__name">היום</p>
+                        <span class="forecast__icon">☀️</span>
+                        <p class="forecast__temperature">
+                            <strong>28°</strong>
+                            <span>19°</span>
+                        </p>
+                    </article>
+
+                    <article class="forecast__day">
+                        <p class="forecast__name">חמישי</p>
+                        <span class="forecast__icon">🌤️</span>
+                        <p class="forecast__temperature">
+                            <strong>27°</strong>
+                            <span>18°</span>
+                        </p>
+                    </article>
+
+                    <article class="forecast__day">
+                        <p class="forecast__name">שישי</p>
+                        <span class="forecast__icon">⛅</span>
+                        <p class="forecast__temperature">
+                            <strong>26°</strong>
+                            <span>18°</span>
+                        </p>
+                    </article>
+
+                    <article class="forecast__day">
+                        <p class="forecast__name">שבת</p>
+                        <span class="forecast__icon">🌦️</span>
+                        <p class="forecast__temperature">
+                            <strong>24°</strong>
+                            <span>17°</span>
+                        </p>
+                    </article>
+
+                    <article class="forecast__day">
+                        <p class="forecast__name">ראשון</p>
+                        <span class="forecast__icon">☀️</span>
+                        <p class="forecast__temperature">
+                            <strong>27°</strong>
+                            <span>18°</span>
+                        </p>
+                    </article>
+                </div>
+            </section>
+            -->
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
